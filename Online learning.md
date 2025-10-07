@@ -1,0 +1,7 @@
+- *I don't have the feedback available to me a priori*
+- *The feedback keeps coming iteratively*
+- *I will have  editors pick 20 stories for me and from those 20 stories I have to figure out which are the ones I put up there prominently*
+- *I am going to get rewards if the user clicks on the story*
+- *I have very few attempts to do*
+- *A solution is [[Dynamic programming]]*
+- *we can use [[bandits]] also*
